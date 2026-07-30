@@ -66,7 +66,7 @@
 
 </p>
 
-## 🌐 Coding Profiles
+## 🌐 Profiles
 
 <p align="center">
 
