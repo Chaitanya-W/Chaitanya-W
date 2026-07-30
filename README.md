@@ -58,6 +58,7 @@
 
 </p>
 
+
 ## 🌐 Profiles
 
 <p align="center">
@@ -75,6 +76,34 @@
 </a>
 
 </p>
+
+
+## 🚀 Featured Project
+
+<table>
+<tr>
+<td width="100%">
+
+### 🩸 Blood Group Detection Using Fingerprint
+
+An AI-powered project that predicts a person's blood group using fingerprint patterns through machine learning.
+
+**✨ Features**
+- 🔍 Fingerprint Image Analysis
+- 🤖 Machine Learning Prediction
+- 📊 Blood Group Classification
+- 🧠 AI-based Healthcare Research
+
+**Tech Stack**
+
+Python • Machine Learning • OpenCV • NumPy • Streamlit
+
+🔗 Repository:
+https://github.com/Chaitanya-W/blood-group-detection-using-fingerprint
+
+</td>
+</tr>
+</table>
 
 
 ## 🛠️ Tech Stack
