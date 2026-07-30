@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Chaitanya Wanjarkar
 
-### 🚀 AI Builder | B.Tech IT Student | Full Stack Developer | AI Enthusiast
+### 🚀 AI Builder | B.Tech IT Student  | AI Enthusiast
 
 ```text
  ██████╗██╗  ██╗ █████╗ ██╗████████╗ █████╗ ███╗   ██╗██╗   ██╗ █████╗
