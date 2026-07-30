@@ -86,7 +86,7 @@
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/chaitanyawanjarkar//">
+<a href="https://www.linkedin.com/in/chaitanyawanjarkar/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
