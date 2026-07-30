@@ -39,15 +39,7 @@
 <img src="https://komarev.com/ghpvc/?username=Chaitanya-W&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
-## 📊 GitHub Statistics
 
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Chaitanya-W&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-W&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 
 ## 🔥 Contribution Streak
