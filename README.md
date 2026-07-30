@@ -31,3 +31,10 @@
 │ 🎯 Current....... Building AI Projects & Preparing for Placements           │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F72F&center=true&vCenter=true&width=800&lines=AI+Builder+%7C+Full+Stack+Developer;B.Tech+Information+Technology+Student;Building+AI+Applications+with+Python;Always+Learning+New+Technologies;Welcome+to+my+GitHub+Profile!" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Chaitanya-W&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</p>
