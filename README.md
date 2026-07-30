@@ -78,7 +78,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,react,nextjs,streamlit,mysql,git,github,vscode&perline=7"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,react,nextjs,mysql,git,github,vscode&perline=7"/>
 
 </p>
 
