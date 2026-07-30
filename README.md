@@ -38,3 +38,71 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Chaitanya-W&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Chaitanya-W&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanya-W&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+
+## 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Chaitanya-W&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chaitanya-W&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Chaitanya-W&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
+
+</p>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,react,nextjs,streamlit,mysql,git,github,vscode&perline=7"/>
+
+</p>
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/chaitanyawanjarkar//">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://github.com/Chaitanya-W">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="mailto:chaitanyawanjarkar06@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+
+---
+
+> "Code. Learn. Build. Repeat. 🚀"
+
+⭐ If you like my projects, consider giving them a star!
