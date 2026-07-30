@@ -66,11 +66,24 @@
 
 </p>
 
-## 🏆 GitHub Trophies
+## 🌐 Coding Profiles
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Chaitanya-W&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
+
+<a href="https://github.com/Chaitanya-W">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/chaitanyawanjarkar">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://leetcode.com/chaitanya-w">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
+</a>
+
 </p>
+
 
 ## 🛠️ Tech Stack
 
