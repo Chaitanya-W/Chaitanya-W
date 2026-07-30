@@ -69,17 +69,17 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Chaitanya-W&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Chaitanya-W&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
 </p>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,react,nextjs,mysql,git,github,vscode&perline=7" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css,react,nextjs,mysql,git,github,vscode&perline=7"/>
-
+<p align="center">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
 ## 🌐 Connect With Me
